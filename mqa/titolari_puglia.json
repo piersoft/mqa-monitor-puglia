@@ -19,13 +19,13 @@
   },
   {
    "id": "r_puglia",
-   "n_ckan": 276,
+   "n_ckan": 277,
    "grezzo": [],
    "comune": false
   },
   {
    "id": "c_a662",
-   "n_ckan": 160,
+   "n_ckan": 158,
    "grezzo": [],
    "comune": true
   },
@@ -116,17 +116,17 @@
    "comune": false
   },
   {
+   "id": "arltl_0",
+   "n_ckan": 14,
+   "grezzo": [],
+   "comune": false
+  },
+  {
    "id": "ato_pu",
    "n_ckan": 13,
    "grezzo": [
     "ATO_PU"
    ],
-   "comune": false
-  },
-  {
-   "id": "arltl_0",
-   "n_ckan": 13,
-   "grezzo": [],
    "comune": false
   },
   {
