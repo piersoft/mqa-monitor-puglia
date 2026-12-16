@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-16",
  "fonte": "https://dati.puglia.it/ckan/api/3/action/package_search",
- "dataset_catalogo": 2134,
+ "dataset_catalogo": 2143,
  "n_titolari": 60,
  "n_comuni": 40,
  "titolari": [
@@ -19,7 +19,7 @@
   },
   {
    "id": "r_puglia",
-   "n_ckan": 295,
+   "n_ckan": 304,
    "grezzo": [],
    "comune": false
   },
