@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "fonte": "https://dati.puglia.it/ckan/api/3/action/package_search",
- "dataset_catalogo": 2152,
+ "dataset_catalogo": 2157,
  "n_titolari": 60,
  "n_comuni": 40,
  "titolari": [
@@ -19,7 +19,7 @@
   },
   {
    "id": "r_puglia",
-   "n_ckan": 312,
+   "n_ckan": 316,
    "grezzo": [],
    "comune": false
   },
@@ -116,14 +116,14 @@
    "comune": true
   },
   {
-   "id": "asl_vvta",
+   "id": "arltl_0",
    "n_ckan": 15,
    "grezzo": [],
    "comune": false
   },
   {
-   "id": "arltl_0",
-   "n_ckan": 14,
+   "id": "asl_vvta",
+   "n_ckan": 15,
    "grezzo": [],
    "comune": false
   },
@@ -166,18 +166,18 @@
    "comune": true
   },
   {
+   "id": "c_f117",
+   "n_ckan": 8,
+   "grezzo": [],
+   "comune": true
+  },
+  {
    "id": "pusv",
    "n_ckan": 8,
    "grezzo": [
     "PUSV"
    ],
    "comune": false
-  },
-  {
-   "id": "c_f117",
-   "n_ckan": 8,
-   "grezzo": [],
-   "comune": true
   },
   {
    "id": "arlpa",
